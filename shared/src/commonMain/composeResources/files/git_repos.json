@@ -1,0 +1,23 @@
+[
+  {
+    "name": "阆苑仓库（惠州学院）",
+    "type": "OFFICIAL",
+    "url": "https://github.com/xiangkanbu-afk/shiguang_warehouse.git",
+    "branch": "hzu-only",
+    "editable": false
+  },
+  {
+    "name": "自定义仓库",
+    "type": "CUSTOM",
+    "url": "",
+    "branch": "",
+    "editable": true
+  },
+  {
+    "name": "私有仓库",
+    "type": "PRIVATE_REPO",
+    "url": "",
+    "branch": "",
+    "editable": true
+  }
+]
